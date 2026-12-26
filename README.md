@@ -1,33 +1,5 @@
-# StudySync
+## **StudySync**
 
-A responsive ed-tech landing page built with plain **HTML** and **CSS** to practice modern frontend layouts and styling.
+**Description:** StudySync is a frontend learning project made using HTML and CSS. It implements various CSS concepts like Grid, Flexbox, Transitions, and more. This project was created with the help of a YouTube tutorial to practice and apply my knowledge.
 
-## Live Demo
-[View StudySync](https://pawankumar-vn.github.io/StudySync/)
-
-## Features & Sections
-- Navigation bar with mobile hamburger icon
-- Hero section (*"Seamless Learning for Brighter Futures"*)
-- Trusted companies logo bar
-- Feature cards grid (*"Our competitive advantage"*)
-- Testimonials section
-- Newsletter signup and footer
-
-## Built With
-- HTML5
-- CSS3 (Flexbox, Grid, Transitions)
-
-## Project Structure
-- `index.html` — page markup
-- `realStyles.css` — styling and layout
-- `images/` — icons, illustrations, and avatars
-
-## Run Locally
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Pawankumar-vn/StudySync.git
-   ```
-2. Open `index.html` in your browser.
-
-## Credit
-Built while practicing HTML and CSS with the help of a YouTube tutorial.
+#### 🔗 **Live Demo:** [https://pawankumar-vn.github.io/StudySync/](https://pawankumar-vn.github.io/StudySync/)
